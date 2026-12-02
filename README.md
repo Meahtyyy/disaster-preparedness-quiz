@@ -1,2 +1,2 @@
-# disaster-preparedness-quiz
-A web application designed to support disaster preparedness and improve community safety.
+防災クイズアプリ
+防災に関するクイズを出し、防災の知識をサポートするアプリです。
