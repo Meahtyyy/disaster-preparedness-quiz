@@ -1,0 +1,84 @@
+{
+  "app": {
+    "title": "防災学習クイズ",
+    "subtitle": "防災を、もっと楽しく、もっと身近に。"
+  },
+  "language": {
+    "label": "表示言語",
+    "ja": "日本語",
+    "en": "English"
+  },
+  "nav": {
+    "home": "ホームへ戻る"
+  },
+  "home": {
+    "heroTitle": "クイズで楽しく防災を学ぼう",
+    "heroDescription": "地震や火災の場面を考えながら、大切な行動を確認できる学習アプリです。日本語と英語に対応しています。",
+    "start": "学習を始める",
+    "featureQuizTitle": "2種類のクイズ",
+    "featureQuizBody": "基礎知識を確かめる四択クイズと、場面に応じた行動を考える状況判断クイズがあります。",
+    "featureLanguageTitle": "日本語・英語対応",
+    "featureLanguageBody": "画面表示だけでなく、問題文・選択肢・解説も言語を切り替えられます。",
+    "featureSourceTitle": "出典を確認できる",
+    "featureSourceBody": "問題と解説には、公的機関などの参照元と確認日を表示します。",
+    "disclaimerTitle": "利用上の注意",
+    "disclaimerBody": "このアプリは防災学習用です。実際の災害時には、自治体、気象庁、消防庁などが発表する最新情報と指示を必ず確認してください。"
+  },
+  "categories": {
+    "title": "学習カテゴリを選ぶ",
+    "description": "学びたい災害テーマとクイズ形式を選んでください。",
+    "quizFormat": "クイズ形式",
+    "questionsCount": "{{count}}問",
+    "startMultipleChoice": "四択クイズを始める",
+    "startScenario": "状況判断を始める"
+  },
+  "quizTypes": {
+    "multiple-choice": {
+      "name": "四択クイズ",
+      "shortName": "四択",
+      "description": "防災の基礎知識を4つの選択肢から答えます。"
+    },
+    "scenario": {
+      "name": "状況判断クイズ",
+      "shortName": "状況判断",
+      "description": "災害の場面で、どのように行動するか考えます。"
+    }
+  },
+  "quiz": {
+    "progress": "{{current}} / {{total}}問目",
+    "scenarioLabel": "状況",
+    "selectPrompt": "答えを1つ選んでください。",
+    "confirm": "回答を確定する",
+    "correct": "正解です",
+    "incorrect": "不正解です",
+    "correctAnswer": "正しい答え",
+    "yourAnswer": "あなたの答え",
+    "explanation": "解説",
+    "caution": "注意点",
+    "sources": "出典",
+    "checkedAt": "確認日",
+    "next": "次の問題へ",
+    "showResult": "結果を見る",
+    "retry": "もう一度挑戦する",
+    "backHome": "ホームへ戻る",
+    "backCategories": "カテゴリ選択へ戻る",
+    "noQuestionsTitle": "問題が見つかりません",
+    "noQuestionsBody": "選択したカテゴリと形式に対応する問題データがありません。",
+    "resultTitle": "学習結果",
+    "resultSummary": "{{total}}問中 {{correct}}問正解",
+    "accuracy": "正答率 {{rate}}%",
+    "resultExcellent": "すばらしいです。学んだことを家族や周囲の人にも共有してみましょう。",
+    "resultGood": "よくできました。間違えた問題の解説も確認しておきましょう。",
+    "resultRetry": "もう一度挑戦して、大切な行動を確認してみましょう。",
+    "loadingErrorTitle": "問題データを読み込めませんでした",
+    "loadingErrorBody": "時間をおいて再度開いてください。解消しない場合は管理者に連絡してください。"
+  },
+  "notFound": {
+    "title": "ページが見つかりません",
+    "body": "URLが正しくないか、ページが移動した可能性があります。",
+    "home": "ホームへ戻る"
+  },
+  "accessibility": {
+    "skipToMain": "メインコンテンツへ移動"
+  }
+}

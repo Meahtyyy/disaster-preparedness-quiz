@@ -1,0 +1,26 @@
+[
+  {
+    "id": "earthquake",
+    "name": {
+      "ja": "地震",
+      "en": "Earthquakes"
+    },
+    "description": {
+      "ja": "揺れを感じたときの行動、家具の固定、備蓄、津波からの避難などを学びます。",
+      "en": "Learn what to do during shaking, how to prepare furniture and supplies, and how to evacuate from tsunamis."
+    },
+    "icon": "earthquake"
+  },
+  {
+    "id": "fire",
+    "name": {
+      "ja": "火災",
+      "en": "Fires"
+    },
+    "description": {
+      "ja": "煙からの避難、初期消火、天ぷら油火災、住宅用火災警報器などを学びます。",
+      "en": "Learn how to evacuate from smoke, extinguish small fires safely, respond to oil fires, and use smoke alarms."
+    },
+    "icon": "fire"
+  }
+]
