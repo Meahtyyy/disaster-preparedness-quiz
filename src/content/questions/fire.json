@@ -1,0 +1,584 @@
+[
+  {
+    "id": "fire-mc-001",
+    "categoryId": "fire",
+    "type": "multiple-choice",
+    "difficulty": "basic",
+    "question": {
+      "ja": "火災で部屋や廊下に煙が充満してきたとき、避難方法として適切なものはどれですか。",
+      "en": "What is the appropriate way to evacuate when a room or corridor fills with smoke during a fire?"
+    },
+    "choices": [
+      {
+        "id": "a",
+        "text": {
+          "ja": "背筋を伸ばして速く走る",
+          "en": "Stand upright and run quickly"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "ja": "煙の中で大きく息を吸う",
+          "en": "Take deep breaths in the smoke"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "ja": "口と鼻を覆い、姿勢を低くして避難する",
+          "en": "Cover your mouth and nose and evacuate while keeping low"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "ja": "一度部屋に戻って様子を見る",
+          "en": "Go back inside to check the situation"
+        }
+      }
+    ],
+    "correctChoiceId": "c",
+    "explanation": {
+      "ja": "煙には有害な気体が含まれ、吸い込むと意識を失う危険があります。口と鼻を覆い、姿勢を低くして避難しましょう。",
+      "en": "Smoke contains harmful gases and can cause loss of consciousness if inhaled. Cover your mouth and nose and evacuate while keeping low."
+    },
+    "sources": [
+      {
+        "title": "消防庁地震防災マニュアル：火災に遭遇した場合",
+        "publisher": "総務省消防庁",
+        "url": "https://www.fdma.go.jp/relocation/bousai_manual/lat/later32.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "fire-mc-002",
+    "categoryId": "fire",
+    "type": "multiple-choice",
+    "difficulty": "basic",
+    "question": {
+      "ja": "天ぷら油が燃えたとき、絶対にしてはいけない行動はどれですか。",
+      "en": "What must you never do when cooking oil catches fire?"
+    },
+    "choices": [
+      {
+        "id": "a",
+        "text": {
+          "ja": "可能であればコンロの火を止める",
+          "en": "Turn off the stove if possible"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "ja": "水をかける",
+          "en": "Pour water on it"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "ja": "適切な消火器具を使う",
+          "en": "Use an appropriate fire extinguisher"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "ja": "ふたなどで空気を遮断する",
+          "en": "Cut off the air with a lid or similar item"
+        }
+      }
+    ],
+    "correctChoiceId": "b",
+    "explanation": {
+      "ja": "天ぷら油火災に水をかけると、油が飛び散り炎が広がって大やけどを負う危険があります。水は絶対にかけないでください。",
+      "en": "Pouring water on an oil fire can scatter burning oil, spread the flames, and cause severe burns. Never use water on it."
+    },
+    "sources": [
+      {
+        "title": "防災危機管理eカレッジ：初期消火",
+        "publisher": "総務省消防庁",
+        "url": "https://www.fdma.go.jp/relocation/e-college/cat67/cat49/cat43/1-14.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "title": "天ぷら油火災（消火器具）",
+        "publisher": "消防庁消防大学校 消防研究センター",
+        "url": "https://nrifd.fdma.go.jp/public_info/faq/tenpura_shokaki/index.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "fire-mc-003",
+    "categoryId": "fire",
+    "type": "multiple-choice",
+    "difficulty": "basic",
+    "question": {
+      "ja": "住宅用火災警報器が鳴ったとき、最初に取るべき行動として適切なものはどれですか。",
+      "en": "What is the appropriate first action when a residential smoke alarm sounds?"
+    },
+    "choices": [
+      {
+        "id": "a",
+        "text": {
+          "ja": "落ち着いて火災かどうか確認し、周囲に知らせながら消火か避難を判断する",
+          "en": "Calmly check whether there is a fire, alert others, and decide whether to extinguish or evacuate"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "ja": "警報器をすぐ外して音を止める",
+          "en": "Immediately remove the alarm to stop the sound"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "ja": "何もせず再び眠る",
+          "en": "Do nothing and go back to sleep"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "ja": "まず荷物をすべてまとめる",
+          "en": "First pack all your belongings"
+        }
+      }
+    ],
+    "correctChoiceId": "a",
+    "explanation": {
+      "ja": "警報が鳴ったら、落ち着いて状況を確認し、周囲に知らせることが大切です。火の大きさや煙の状況に応じて、初期消火か避難かを判断します。",
+      "en": "When the alarm sounds, calmly check the situation and alert others. Decide whether initial extinguishing or evacuation is appropriate based on the fire and smoke conditions."
+    },
+    "sources": [
+      {
+        "title": "住宅用火災警報器が鳴ったら",
+        "publisher": "総務省消防庁",
+        "url": "https://www.fdma.go.jp/relocation/html/life/yobou_contents/materials/pdf/30_keihoki_ja.pdf",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "fire-mc-004",
+    "categoryId": "fire",
+    "type": "multiple-choice",
+    "difficulty": "basic",
+    "question": {
+      "ja": "炎が天井まで届いている火災で、取るべき行動はどれですか。",
+      "en": "What should you do if flames have reached the ceiling?"
+    },
+    "choices": [
+      {
+        "id": "a",
+        "text": {
+          "ja": "天井めがけて水をかける",
+          "en": "Throw water toward the ceiling"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "ja": "消火器を使い切るまで残る",
+          "en": "Stay until the extinguisher is empty"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "ja": "写真を撮ってから逃げる",
+          "en": "Take photos before escaping"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "ja": "消火をあきらめ、速やかに避難する",
+          "en": "Give up extinguishing and evacuate promptly"
+        }
+      }
+    ],
+    "correctChoiceId": "d",
+    "explanation": {
+      "ja": "一般に初期消火が可能なのは炎が天井に届くまでとされます。天井に火が燃え移ったら無理をせず、速やかに避難してください。",
+      "en": "Initial extinguishing is generally considered possible only before flames reach the ceiling. If fire reaches the ceiling, do not take risks; evacuate promptly."
+    },
+    "sources": [
+      {
+        "title": "防災危機管理eカレッジ：初期消火",
+        "publisher": "総務省消防庁",
+        "url": "https://www.fdma.go.jp/relocation/e-college/cat67/cat49/cat43/1-14.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "title": "住宅防火読本 火災から命を守る",
+        "publisher": "総務省消防庁",
+        "url": "https://www.fdma.go.jp/relocation/html/life/yobou_contents/materials/pdf/33_kasai.pdf",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "fire-mc-005",
+    "categoryId": "fire",
+    "type": "multiple-choice",
+    "difficulty": "basic",
+    "question": {
+      "ja": "住宅用火災警報器が重要な理由として適切なものはどれですか。",
+      "en": "Why are residential smoke alarms important?"
+    },
+    "choices": [
+      {
+        "id": "a",
+        "text": {
+          "ja": "火災を完全に防ぐことができるから",
+          "en": "Because they can completely prevent fires"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "ja": "煙や熱を早く検知し、避難や初期対応を早められるから",
+          "en": "Because they detect smoke or heat early and help people evacuate or respond sooner"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "ja": "119番へ自動で連絡して消防車を呼べるから",
+          "en": "Because they automatically call 119 and dispatch a fire truck"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "ja": "一度設置すれば点検は不要だから",
+          "en": "Because they never need checking once installed"
+        }
+      }
+    ],
+    "correctChoiceId": "b",
+    "explanation": {
+      "ja": "住宅用火災警報器は煙や熱を早く検知して知らせます。就寝中などでも気づきやすくなりますが、定期的な動作確認も必要です。",
+      "en": "Residential smoke alarms detect smoke or heat early and alert occupants. They are especially important while people are asleep, but they also need regular operational checks."
+    },
+    "sources": [
+      {
+        "title": "住宅用火災警報器が鳴ったら",
+        "publisher": "総務省消防庁",
+        "url": "https://www.fdma.go.jp/relocation/html/life/yobou_contents/materials/pdf/30_keihoki_ja.pdf",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "fire-sc-001",
+    "categoryId": "fire",
+    "type": "scenario",
+    "difficulty": "basic",
+    "question": {
+      "ja": "このとき、どのように行動しますか。",
+      "en": "What should you do in this situation?"
+    },
+    "choices": [
+      {
+        "id": "a",
+        "text": {
+          "ja": "水を入れたボウルをそのまま鍋にかける",
+          "en": "Pour a bowl of water directly into the pan"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "ja": "燃えている鍋を持って外へ出る",
+          "en": "Carry the burning pan outside"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "ja": "無理のない範囲でコンロの火を止め、ふたをするか適切な消火器具で消火する",
+          "en": "Turn off the stove if safe, then smother the fire with a lid or use an appropriate extinguisher"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "ja": "野菜を入れて火を弱める",
+          "en": "Put vegetables into the pan to weaken the fire"
+        }
+      }
+    ],
+    "correctChoiceId": "c",
+    "explanation": {
+      "ja": "天ぷら油火災では、水や水分の多い物を入れると油が激しく飛び散ります。可能であれば火を止め、ふたや適切な消火器具で空気を遮断します。",
+      "en": "In an oil fire, adding water or water-containing food can scatter hot oil violently. If possible, turn off the heat and smother the fire with a lid or use an appropriate extinguisher."
+    },
+    "sources": [
+      {
+        "title": "防災危機管理eカレッジ：初期消火",
+        "publisher": "総務省消防庁",
+        "url": "https://www.fdma.go.jp/relocation/e-college/cat67/cat49/cat43/1-14.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "title": "天ぷら油火災（消火器具）",
+        "publisher": "消防庁消防大学校 消防研究センター",
+        "url": "https://nrifd.fdma.go.jp/public_info/faq/tenpura_shokaki/index.html",
+        "checkedAt": "2026-12-02"
+      }
+    ],
+    "situation": {
+      "ja": "台所で天ぷら油を加熱していた鍋から炎が上がりました。炎はまだ小さく、天井には届いていません。",
+      "en": "A pan of cooking oil has caught fire in your kitchen. The flames are still small and have not reached the ceiling."
+    },
+    "caution": {
+      "ja": "油は高温です。近づきすぎるとやけどの危険があるため、安全に行えない場合はすぐに避難してください。",
+      "en": "The oil is extremely hot. If you cannot act safely, evacuate immediately because getting too close can cause burns."
+    }
+  },
+  {
+    "id": "fire-sc-002",
+    "categoryId": "fire",
+    "type": "scenario",
+    "difficulty": "basic",
+    "question": {
+      "ja": "夜中に住宅用火災警報器が鳴り、廊下に煙があります。どのように行動しますか。",
+      "en": "A smoke alarm sounds at night and there is smoke in the hallway. What should you do?"
+    },
+    "choices": [
+      {
+        "id": "a",
+        "text": {
+          "ja": "家族に大声で火災を知らせ、口と鼻を覆って姿勢を低くしながら避難する",
+          "en": "Shout to alert your family, cover your mouth and nose, and evacuate while keeping low"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "ja": "静かに荷物を集めてから避難する",
+          "en": "Quietly collect your belongings before evacuating"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "ja": "煙が少なくなるまで部屋で待つ",
+          "en": "Wait in the room until the smoke decreases"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "ja": "窓を開けて煙に向かって深呼吸する",
+          "en": "Open a window and take deep breaths in the smoke"
+        }
+      }
+    ],
+    "correctChoiceId": "a",
+    "explanation": {
+      "ja": "火災では周囲に知らせ、煙を吸わないように姿勢を低くして速やかに避難します。荷物にこだわらず、安全な場所から119番通報などの対応を行いましょう。",
+      "en": "During a fire, alert others and evacuate promptly while keeping low to avoid inhaling smoke. Do not worry about belongings; call 119 or take other action from a safe place."
+    },
+    "sources": [
+      {
+        "title": "消防庁地震防災マニュアル：火災に遭遇した場合",
+        "publisher": "総務省消防庁",
+        "url": "https://www.fdma.go.jp/relocation/bousai_manual/lat/later32.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "title": "住宅防火読本 火災から命を守る",
+        "publisher": "総務省消防庁",
+        "url": "https://www.fdma.go.jp/relocation/html/life/yobou_contents/materials/pdf/33_kasai.pdf",
+        "checkedAt": "2026-12-02"
+      }
+    ],
+    "situation": {
+      "ja": "就寝中に住宅用火災警報器が鳴りました。部屋の外の廊下には煙が入ってきています。",
+      "en": "A residential smoke alarm sounds while you are asleep. Smoke is entering the hallway outside your room."
+    }
+  },
+  {
+    "id": "fire-sc-003",
+    "categoryId": "fire",
+    "type": "scenario",
+    "difficulty": "basic",
+    "question": {
+      "ja": "ホテルで火災が発生しました。避難方法として適切なものはどれですか。",
+      "en": "A fire breaks out in a hotel. What is the appropriate way to evacuate?"
+    },
+    "choices": [
+      {
+        "id": "a",
+        "text": {
+          "ja": "速いのでエレベーターを使う",
+          "en": "Use the elevator because it is faster"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "ja": "非常放送や係員の指示を確認し、避難階段を使って避難する",
+          "en": "Check emergency announcements or staff instructions and evacuate using the emergency stairs"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "ja": "部屋へ戻って忘れ物を確認する",
+          "en": "Return to your room to check for forgotten items"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "ja": "人が少ない廊下へその場で移動する",
+          "en": "Move only to a less crowded hallway"
+        }
+      }
+    ],
+    "correctChoiceId": "b",
+    "explanation": {
+      "ja": "ホテルなどではエレベーターでの避難は危険です。非常放送や係員の指示を聞き、避難階段を使いましょう。日頃から非常口や避難経路を確認することが大切です。",
+      "en": "In hotels and similar buildings, using an elevator during a fire is dangerous. Listen for emergency announcements or staff instructions and use the emergency stairs. It is important to check exits and evacuation routes in advance."
+    },
+    "sources": [
+      {
+        "title": "防災危機管理eカレッジ：避難",
+        "publisher": "総務省消防庁",
+        "url": "https://www.fdma.go.jp/relocation/e-college/cat65/cat64/cat34/1-20.html",
+        "checkedAt": "2026-12-02"
+      }
+    ],
+    "situation": {
+      "ja": "宿泊しているホテルで火災報知設備が鳴り、放送で火災が確認されたと伝えられました。",
+      "en": "The fire alarm sounds in the hotel where you are staying, and an announcement says a fire has been confirmed."
+    }
+  },
+  {
+    "id": "fire-sc-004",
+    "categoryId": "fire",
+    "type": "scenario",
+    "difficulty": "basic",
+    "question": {
+      "ja": "小さな火災を消火器で消すときの行動として適切なものはどれですか。",
+      "en": "What is the appropriate action when using a fire extinguisher on a small fire?"
+    },
+    "choices": [
+      {
+        "id": "a",
+        "text": {
+          "ja": "炎の上のほうだけをねらう",
+          "en": "Aim only at the top of the flames"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "ja": "出口をふさぐ位置に立って消火する",
+          "en": "Stand in a position that blocks the exit while extinguishing"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "ja": "誰にも知らせず一人で消火する",
+          "en": "Extinguish it alone without telling anyone"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "ja": "周囲に知らせ、逃げ道を確保したうえで火の根元に消火剤を向ける",
+          "en": "Alert others, secure an escape route, and aim the extinguishing agent at the base of the fire"
+        }
+      }
+    ],
+    "correctChoiceId": "d",
+    "explanation": {
+      "ja": "消火器は火の根元をねらって使います。室内では逃げ道を確保し、出口を背にして使うこと、周囲に知らせて協力することが大切です。",
+      "en": "Aim a fire extinguisher at the base of the fire. Indoors, secure an escape route, keep the exit behind you, and alert others so they can help."
+    },
+    "sources": [
+      {
+        "title": "防災危機管理eカレッジ：初期消火",
+        "publisher": "総務省消防庁",
+        "url": "https://www.fdma.go.jp/relocation/e-college/cat67/cat49/cat43/1-14.html",
+        "checkedAt": "2026-12-02"
+      }
+    ],
+    "situation": {
+      "ja": "部屋のごみ箱から小さな炎が出ています。近くに住宅用消火器があり、炎は天井まで届いていません。",
+      "en": "A small flame is coming from a waste bin in a room. A household fire extinguisher is nearby, and the flames have not reached the ceiling."
+    },
+    "caution": {
+      "ja": "消火器の薬剤がなくなった、炎が大きい、煙が強い場合は無理をせず避難してください。",
+      "en": "If the extinguisher runs out, the flames are large, or smoke is heavy, do not continue; evacuate."
+    }
+  },
+  {
+    "id": "fire-sc-005",
+    "categoryId": "fire",
+    "type": "scenario",
+    "difficulty": "basic",
+    "question": {
+      "ja": "一度避難したあとの行動として適切なものはどれですか。",
+      "en": "What is the appropriate action after you have evacuated once?"
+    },
+    "choices": [
+      {
+        "id": "a",
+        "text": {
+          "ja": "どんな物が残っていても建物には戻らず、消防隊などに状況を伝える",
+          "en": "Do not go back into the building for any item; tell the fire department or responders about the situation"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "ja": "スマートフォンを取りにすぐ戻る",
+          "en": "Go back immediately to get your smartphone"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "ja": "家族の写真だけなら取りに戻る",
+          "en": "Go back only to retrieve family photos"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "ja": "火が小さく見えたら室内を確認しに行く",
+          "en": "Go back to check the room if the fire looks small"
+        }
+      }
+    ],
+    "correctChoiceId": "a",
+    "explanation": {
+      "ja": "一度避難したら、持ち物を取りに戻ってはいけません。煙や炎は急激に広がることがあります。残っている人や物の状況は消防隊などに伝えましょう。",
+      "en": "Once you have evacuated, never go back for belongings. Smoke and flames can spread rapidly. Tell firefighters or other responders about people or items that may remain inside."
+    },
+    "sources": [
+      {
+        "title": "住宅防火読本 火災から命を守る",
+        "publisher": "総務省消防庁",
+        "url": "https://www.fdma.go.jp/relocation/html/life/yobou_contents/materials/pdf/33_kasai.pdf",
+        "checkedAt": "2026-12-02"
+      }
+    ],
+    "situation": {
+      "ja": "住宅火災で外へ避難しましたが、充電中のスマートフォンを部屋に置いたままです。",
+      "en": "You evacuated from a house fire, but your charging smartphone is still inside the room."
+    }
+  }
+]

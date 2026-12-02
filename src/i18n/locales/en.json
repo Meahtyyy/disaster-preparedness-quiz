@@ -1,0 +1,84 @@
+{
+  "app": {
+    "title": "Disaster Preparedness Quiz",
+    "subtitle": "Make disaster learning more engaging and accessible."
+  },
+  "language": {
+    "label": "Language",
+    "ja": "日本語",
+    "en": "English"
+  },
+  "nav": {
+    "home": "Back to home"
+  },
+  "home": {
+    "heroTitle": "Learn disaster preparedness through quizzes",
+    "heroDescription": "Practice important actions for earthquakes and fires in Japanese or English.",
+    "start": "Start learning",
+    "featureQuizTitle": "Two types of quizzes",
+    "featureQuizBody": "Check basic knowledge in multiple-choice quizzes and practice decisions in scenario quizzes.",
+    "featureLanguageTitle": "Japanese and English",
+    "featureLanguageBody": "Questions, choices, explanations, and screen text can be switched between languages.",
+    "featureSourceTitle": "Check the sources",
+    "featureSourceBody": "Questions and explanations show references from public organizations and the date they were checked.",
+    "disclaimerTitle": "Important notice",
+    "disclaimerBody": "This app is for disaster preparedness learning. In an actual disaster, always check the latest information and instructions from your local government, the Japan Meteorological Agency, the Fire and Disaster Management Agency, and other official sources."
+  },
+  "categories": {
+    "title": "Choose a learning category",
+    "description": "Select a disaster topic and quiz format.",
+    "quizFormat": "Quiz format",
+    "questionsCount": "{{count}} questions",
+    "startMultipleChoice": "Start multiple choice",
+    "startScenario": "Start scenario quiz"
+  },
+  "quizTypes": {
+    "multiple-choice": {
+      "name": "Multiple choice",
+      "shortName": "Multiple choice",
+      "description": "Answer basic disaster preparedness questions by choosing one of four options."
+    },
+    "scenario": {
+      "name": "Scenario quiz",
+      "shortName": "Scenario",
+      "description": "Think about how to act in realistic disaster situations."
+    }
+  },
+  "quiz": {
+    "progress": "Question {{current}} of {{total}}",
+    "scenarioLabel": "Situation",
+    "selectPrompt": "Choose one answer.",
+    "confirm": "Confirm answer",
+    "correct": "Correct",
+    "incorrect": "Incorrect",
+    "correctAnswer": "Correct answer",
+    "yourAnswer": "Your answer",
+    "explanation": "Explanation",
+    "caution": "Important caution",
+    "sources": "Sources",
+    "checkedAt": "Checked on",
+    "next": "Next question",
+    "showResult": "Show result",
+    "retry": "Try again",
+    "backHome": "Back to home",
+    "backCategories": "Back to categories",
+    "noQuestionsTitle": "No questions found",
+    "noQuestionsBody": "There are no questions for the selected category and format.",
+    "resultTitle": "Your result",
+    "resultSummary": "{{correct}} correct out of {{total}}",
+    "accuracy": "Accuracy: {{rate}}%",
+    "resultExcellent": "Excellent work. Try sharing what you learned with your family and people around you.",
+    "resultGood": "Good work. Review the explanations for the questions you missed.",
+    "resultRetry": "Try again and review the important actions.",
+    "loadingErrorTitle": "Could not load the quiz data",
+    "loadingErrorBody": "Please open the page again later. If the problem continues, contact the administrator."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "body": "The URL may be incorrect, or the page may have moved.",
+    "home": "Back to home"
+  },
+  "accessibility": {
+    "skipToMain": "Skip to main content"
+  }
+}

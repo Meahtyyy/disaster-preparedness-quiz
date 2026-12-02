@@ -1,0 +1,566 @@
+[
+  {
+    "id": "eq-mc-001",
+    "categoryId": "earthquake",
+    "type": "multiple-choice",
+    "difficulty": "basic",
+    "question": {
+      "ja": "屋内で強い揺れを感じたとき、まず取るべき行動はどれですか。",
+      "en": "What should you do first when you feel strong shaking indoors?"
+    },
+    "choices": [
+      {
+        "id": "a",
+        "text": {
+          "ja": "すぐに外へ走って出る",
+          "en": "Run outside immediately"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "ja": "丈夫な机やテーブルの下に入り、頭を守って揺れが収まるのを待つ",
+          "en": "Get under a sturdy desk or table, protect your head, and wait until the shaking stops"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "ja": "窓のそばで様子を見る",
+          "en": "Stand near a window and watch"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "ja": "エレベーターで下の階へ移動する",
+          "en": "Move to a lower floor by elevator"
+        }
+      }
+    ],
+    "correctChoiceId": "b",
+    "explanation": {
+      "ja": "強い揺れの最中に動くと、転倒した家具や落下物でけがをする危険があります。まず丈夫な机などの下で頭を守り、揺れが収まるのを待ちましょう。",
+      "en": "Moving during strong shaking can lead to injuries from falling objects or toppling furniture. First protect your head under a sturdy desk or similar object and wait until the shaking stops."
+    },
+    "sources": [
+      {
+        "title": "地震に自信を：まず落ち着いて身の安全を確保する",
+        "publisher": "総務省消防庁",
+        "url": "https://www.fdma.go.jp/publication/database/jishin2jishin/post17.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "eq-mc-002",
+    "categoryId": "earthquake",
+    "type": "multiple-choice",
+    "difficulty": "basic",
+    "question": {
+      "ja": "地震に備えて家具を固定する主な理由はどれですか。",
+      "en": "What is the main reason for securing furniture before an earthquake?"
+    },
+    "choices": [
+      {
+        "id": "a",
+        "text": {
+          "ja": "部屋を見た目よく整えるため",
+          "en": "To make the room look tidy"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "ja": "家具を長持ちさせるため",
+          "en": "To make furniture last longer"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "ja": "転倒や移動によるけがを防ぎ、避難経路をふさがないため",
+          "en": "To prevent injuries from toppling or moving furniture and keep evacuation routes clear"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "ja": "地震の揺れそのものを止めるため",
+          "en": "To stop the earthquake shaking itself"
+        }
+      }
+    ],
+    "correctChoiceId": "c",
+    "explanation": {
+      "ja": "固定していない家具は倒れたり移動したりして、人にけがをさせたり避難経路をふさいだりする危険があります。日頃から固定と配置の見直しが重要です。",
+      "en": "Unsecured furniture can topple or move, injuring people and blocking evacuation routes. It is important to secure furniture and review its placement in advance."
+    },
+    "sources": [
+      {
+        "title": "事前防災徹底のための緊急要請",
+        "publisher": "防災庁",
+        "url": "https://www.bousai.go.jp/juyou/emergency_request.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "eq-mc-003",
+    "categoryId": "earthquake",
+    "type": "multiple-choice",
+    "difficulty": "basic",
+    "question": {
+      "ja": "家庭での水や食料の備蓄として、現在の公的な目安に近いものはどれですか。",
+      "en": "Which is closest to the current official guideline for household water and food stockpiles?"
+    },
+    "choices": [
+      {
+        "id": "a",
+        "text": {
+          "ja": "最低3日分、できれば1週間分",
+          "en": "At least three days, and preferably about one week"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "ja": "半日分あれば十分",
+          "en": "Half a day is enough"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "ja": "1か月分なければ意味がない",
+          "en": "It is pointless unless you have one month of supplies"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "ja": "飲料水だけ備えればよい",
+          "en": "Only drinking water is necessary"
+        }
+      }
+    ],
+    "correctChoiceId": "a",
+    "explanation": {
+      "ja": "大規模災害ではすぐに支援が届かないことがあります。水・食料は最低3日分、できれば1週間分を備え、日常使いながら補充する方法が推奨されています。",
+      "en": "In a major disaster, help may not arrive immediately. It is recommended to keep at least three days, and preferably about one week, of water and food while rotating supplies in daily life."
+    },
+    "sources": [
+      {
+        "title": "事前防災徹底のための緊急要請",
+        "publisher": "防災庁",
+        "url": "https://www.bousai.go.jp/juyou/emergency_request.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "eq-mc-004",
+    "categoryId": "earthquake",
+    "type": "multiple-choice",
+    "difficulty": "basic",
+    "question": {
+      "ja": "屋外の住宅地で強い揺れを感じたとき、避けるべき行動はどれですか。",
+      "en": "What should you avoid when you feel strong shaking outdoors in a residential area?"
+    },
+    "choices": [
+      {
+        "id": "a",
+        "text": {
+          "ja": "ブロック塀のそばに寄る",
+          "en": "Move close to a concrete block wall"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "ja": "電柱や自動販売機から離れる",
+          "en": "Move away from utility poles and vending machines"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "ja": "落下物に注意する",
+          "en": "Watch out for falling objects"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "ja": "周囲の状況を確認する",
+          "en": "Check the situation around you"
+        }
+      }
+    ],
+    "correctChoiceId": "a",
+    "explanation": {
+      "ja": "ブロック塀、電柱、自動販売機、屋根瓦などは倒れたり落ちたりする危険があります。それらから離れ、頭上と周囲に注意しましょう。",
+      "en": "Concrete block walls, utility poles, vending machines, roof tiles, and other objects can fall or topple. Move away from them and pay attention overhead and around you."
+    },
+    "sources": [
+      {
+        "title": "消防庁地震防災マニュアル：住宅地",
+        "publisher": "総務省消防庁",
+        "url": "https://www.fdma.go.jp/relocation/bousai_manual/occ/occurrence210.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "eq-mc-005",
+    "categoryId": "earthquake",
+    "type": "multiple-choice",
+    "difficulty": "basic",
+    "question": {
+      "ja": "エレベーターに乗っているときに地震を感じた場合の基本動作はどれですか。",
+      "en": "What is the basic action to take if you are in an elevator during an earthquake?"
+    },
+    "choices": [
+      {
+        "id": "a",
+        "text": {
+          "ja": "何もせず最上階まで行く",
+          "en": "Do nothing and go to the top floor"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "ja": "すべての階のボタンを押し、最初に停止した階で状況を見て降りる",
+          "en": "Press the buttons for all floors and get off at the first floor where it stops after checking the situation"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "ja": "ドアを無理に開けて脱出する",
+          "en": "Force the doors open and escape"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "ja": "しゃがんで救助が来るまで何も連絡しない",
+          "en": "Crouch and wait for rescue without contacting anyone"
+        }
+      }
+    ],
+    "correctChoiceId": "b",
+    "explanation": {
+      "ja": "地震時はすべての階のボタンを押し、最初に停止した階で降りることが原則です。閉じ込められた場合は、非常用呼び出しボタンなどで連絡を取りましょう。",
+      "en": "During an earthquake, the general rule is to press the buttons for all floors and exit at the first floor where the elevator stops. If trapped, use the emergency call button or another means to contact help."
+    },
+    "sources": [
+      {
+        "title": "消防庁地震防災マニュアル：エレベーター",
+        "publisher": "総務省消防庁",
+        "url": "https://www.fdma.go.jp/relocation/bousai_manual/occ/occurrence180.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "eq-sc-001",
+    "categoryId": "earthquake",
+    "type": "scenario",
+    "difficulty": "basic",
+    "question": {
+      "ja": "あなたはどのように行動しますか。",
+      "en": "What should you do?"
+    },
+    "choices": [
+      {
+        "id": "a",
+        "text": {
+          "ja": "まず自分の身を守り、揺れが収まってから安全を確認して火を止める",
+          "en": "First protect yourself, then turn off the heat after the shaking stops and it is safe"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "ja": "強い揺れの最中でもすぐコンロに近づいて火を止める",
+          "en": "Immediately approach the stove during strong shaking and turn off the heat"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "ja": "水を入れた鍋を持って外へ逃げる",
+          "en": "Carry the pot of water outside"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "ja": "家中の窓をすべて開ける",
+          "en": "Open every window in the home"
+        }
+      }
+    ],
+    "correctChoiceId": "a",
+    "explanation": {
+      "ja": "強い揺れの最中にコンロへ近づくと、転倒物や落下物でけがをする危険があります。まず身を守り、揺れが収まって安全を確認してから火を止めましょう。",
+      "en": "Approaching the stove during strong shaking can expose you to falling or toppling objects. Protect yourself first, then turn off the heat after the shaking stops and it is safe."
+    },
+    "sources": [
+      {
+        "title": "地震に自信を：まず落ち着いて身の安全を確保する",
+        "publisher": "総務省消防庁",
+        "url": "https://www.fdma.go.jp/publication/database/jishin2jishin/post17.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "title": "地震に自信を：あわてず冷静に火災を防ぐ",
+        "publisher": "総務省消防庁",
+        "url": "https://www.fdma.go.jp/publication/database/jishin2jishin/post16.html",
+        "checkedAt": "2026-12-02"
+      }
+    ],
+    "situation": {
+      "ja": "夕食の支度中に強い揺れが始まりました。コンロでは鍋を加熱しています。",
+      "en": "You are cooking dinner when strong shaking begins. A pot is heating on the stove."
+    },
+    "caution": {
+      "ja": "実際の状況では、コンロの状態や周囲の安全を確認してください。無理に火元へ近づかないことが大切です。",
+      "en": "In a real situation, check the stove and the safety of the area around you. Do not force yourself to approach the heat source."
+    }
+  },
+  {
+    "id": "eq-sc-002",
+    "categoryId": "earthquake",
+    "type": "scenario",
+    "difficulty": "basic",
+    "question": {
+      "ja": "海岸で強い揺れを感じたあなたは、どのように行動しますか。",
+      "en": "You feel strong shaking while at the coast. What should you do?"
+    },
+    "choices": [
+      {
+        "id": "a",
+        "text": {
+          "ja": "波の様子を見るまで待つ",
+          "en": "Wait to see how the waves behave"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "ja": "いったん海に近づいて写真を撮る",
+          "en": "Move closer to the sea to take photos"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "ja": "避難指示を待たず、高台や津波避難場所へすぐ避難する",
+          "en": "Evacuate immediately to high ground or a tsunami evacuation site without waiting for instructions"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "ja": "津波警報が出ていないので、その場にとどまる",
+          "en": "Stay there because no tsunami warning has been issued"
+        }
+      }
+    ],
+    "correctChoiceId": "c",
+    "explanation": {
+      "ja": "海岸で強い揺れを感じたら、津波に備えて避難指示を待たずに高台などへ避難します。津波は繰り返し来ることがあり、一度波が引いても戻ってはいけません。",
+      "en": "If you feel strong shaking at the coast, evacuate to high ground or another safe location without waiting for instructions because a tsunami may come. Tsunamis can arrive repeatedly, and you must not return after the first wave recedes."
+    },
+    "sources": [
+      {
+        "title": "消防庁地震防災マニュアル：海岸",
+        "publisher": "総務省消防庁",
+        "url": "https://www.fdma.go.jp/relocation/bousai_manual/occ/occurrence230.html",
+        "checkedAt": "2026-12-02"
+      }
+    ],
+    "situation": {
+      "ja": "海の近くを歩いていると、長く強い揺れを感じました。まだ津波警報は聞こえていません。",
+      "en": "You are walking near the sea when you feel long, strong shaking. You have not heard a tsunami warning yet."
+    }
+  },
+  {
+    "id": "eq-sc-003",
+    "categoryId": "earthquake",
+    "type": "scenario",
+    "difficulty": "basic",
+    "question": {
+      "ja": "地震後の情報に接したあなたは、どのように行動するのが適切ですか。",
+      "en": "What is the appropriate action when you see information after an earthquake?"
+    },
+    "choices": [
+      {
+        "id": "a",
+        "text": {
+          "ja": "投稿が多ければ事実だと判断する",
+          "en": "Assume a post is true if many people share it"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "ja": "公的機関や自治体の情報を確認し、未確認の情報を広めない",
+          "en": "Check information from public organizations and local governments, and do not spread unverified information"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "ja": "最初に見た情報だけを信じる",
+          "en": "Believe only the first piece of information you saw"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "ja": "家族以外には情報を伝えない",
+          "en": "Do not share information with anyone except family"
+        }
+      }
+    ],
+    "correctChoiceId": "b",
+    "explanation": {
+      "ja": "災害時は誤った情報が広がることがあります。自治体や公的機関などの情報を確認し、未確認の情報をそのまま広めないようにしましょう。",
+      "en": "False information can spread during disasters. Check information from local governments and public organizations, and do not forward unverified information."
+    },
+    "sources": [
+      {
+        "title": "地震に自信を",
+        "publisher": "総務省消防庁",
+        "url": "https://www.fdma.go.jp/publication/database/jishin2jishin/",
+        "checkedAt": "2026-12-02"
+      }
+    ],
+    "situation": {
+      "ja": "地震のあと、SNSで「水道は使えない」「避難所は閉鎖された」という投稿を見ましたが、出典が分かりません。",
+      "en": "After an earthquake, you see social media posts saying “the water supply is unavailable” and “the shelter is closed,” but the source is unclear."
+    }
+  },
+  {
+    "id": "eq-sc-004",
+    "categoryId": "earthquake",
+    "type": "scenario",
+    "difficulty": "basic",
+    "question": {
+      "ja": "揺れが収まった直後の対応として適切なものはどれですか。",
+      "en": "What is the appropriate action immediately after the shaking stops?"
+    },
+    "choices": [
+      {
+        "id": "a",
+        "text": {
+          "ja": "誰にも知らせず、一人で消火を続ける",
+          "en": "Keep trying to extinguish it alone without telling anyone"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "ja": "消火できそうでも天井まで燃え広がるまで待つ",
+          "en": "Wait until the fire reaches the ceiling even if it looks extinguishable"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "ja": "荷物を集めてから火の確認をする",
+          "en": "Collect your belongings before checking the fire"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "ja": "周囲に大声で火災を知らせ、安全と逃げ道を確認しながら、小さな火なら初期消火を試みる",
+          "en": "Shout to alert others, check safety and an escape route, and try initial extinguishing only if the fire is small"
+        }
+      }
+    ],
+    "correctChoiceId": "d",
+    "explanation": {
+      "ja": "出火時は周囲へ知らせ、協力して初期消火することが大切です。ただし、炎が天井まで届くなど危険な場合は無理をせず避難します。",
+      "en": "When a fire starts, it is important to alert people nearby and work together on initial extinguishing. However, if the fire reaches the ceiling or becomes dangerous, evacuate without taking risks."
+    },
+    "sources": [
+      {
+        "title": "地震に自信を：あわてず冷静に火災を防ぐ",
+        "publisher": "総務省消防庁",
+        "url": "https://www.fdma.go.jp/publication/database/jishin2jishin/post16.html",
+        "checkedAt": "2026-12-02"
+      }
+    ],
+    "situation": {
+      "ja": "強い揺れが収まりました。台所のコンロから小さな炎が見えますが、今のところ天井までは届いていません。",
+      "en": "The strong shaking has stopped. You see a small flame at the kitchen stove, but it has not reached the ceiling yet."
+    },
+    "caution": {
+      "ja": "初期消火は安全が確保できる場合に限ります。危険を感じたらすぐに避難してください。",
+      "en": "Attempt initial extinguishing only when you can do so safely. If you feel danger, evacuate immediately."
+    }
+  },
+  {
+    "id": "eq-sc-005",
+    "categoryId": "earthquake",
+    "type": "scenario",
+    "difficulty": "basic",
+    "question": {
+      "ja": "家族で地震に備える方法として最も適切なものはどれですか。",
+      "en": "Which is the most appropriate way for a family to prepare for an earthquake?"
+    },
+    "choices": [
+      {
+        "id": "a",
+        "text": {
+          "ja": "家具の固定、非常用持ち出し品、避難場所や経路の確認を日頃から行う",
+          "en": "Secure furniture, prepare emergency items, and check evacuation sites and routes in advance"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "ja": "地震が起きてから初めて必要な物を考える",
+          "en": "Think about what you need only after an earthquake occurs"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "ja": "非常用持ち出し品は重いので一人分だけ用意する",
+          "en": "Prepare emergency items for only one person because they are heavy"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "ja": "避難経路は毎回その場で考える",
+          "en": "Decide evacuation routes on the spot each time"
+        }
+      }
+    ],
+    "correctChoiceId": "a",
+    "explanation": {
+      "ja": "地震はいつ起きるか分かりません。家具の固定、備蓄、非常用持ち出し品、ハザードマップや避難経路の確認を日頃から行うことが重要です。",
+      "en": "Earthquakes can happen at any time. It is important to secure furniture, stockpile supplies, prepare emergency items, and check hazard maps and evacuation routes in advance."
+    },
+    "sources": [
+      {
+        "title": "事前防災徹底のための緊急要請",
+        "publisher": "防災庁",
+        "url": "https://www.bousai.go.jp/juyou/emergency_request.html",
+        "checkedAt": "2026-12-02"
+      }
+    ],
+    "situation": {
+      "ja": "家族で「地震に備えて何をしておくべきか」を話し合っています。",
+      "en": "Your family is discussing what you should do to prepare for an earthquake."
+    }
+  }
+]
